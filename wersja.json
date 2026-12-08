@@ -1,6 +1,6 @@
 {
-  "kod": 4,
-  "nazwa": "0.4.0",
-  "opis": "Motywy: jasny i wysoki kontrast (Ustawienia > Wygl\u0105d), uk\u0142ad na tabletach.",
-  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.4.0/JavaQuest-Mobile.apk"
+  "kod": 5,
+  "nazwa": "0.4.1",
+  "opis": "Poprawka: motyw jest stosowany od pierwszej klatki, bez b\u0142ysku ciemnego t\u0142a; domy\u015blnie zgodny z systemem.",
+  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.4.1/JavaQuest-Mobile.apk"
 }
