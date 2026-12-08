@@ -1,6 +1,6 @@
 {
-  "kod": 1,
-  "nazwa": "0.1.0",
-  "opis": "",
-  "apk": ""
+  "kod": 2,
+  "nazwa": "0.2.0",
+  "opis": "Diagnostyka, testy na przeskoczenie, ekran Post\u0119py, wizualizator kodu krok po kroku, laboratorium algorytm\u00f3w, lektor lekcji i powiadomienia.",
+  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.2.0/JavaQuest-Mobile.apk"
 }
