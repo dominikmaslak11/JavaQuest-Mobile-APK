@@ -1,6 +1,6 @@
 {
-  "kod": 3,
-  "nazwa": "0.3.0",
-  "opis": "Import post\u0119pu z komputera (postep.properties lub zip), kopie zapasowe, zapis kopii do Pobranych.",
-  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.3.0/JavaQuest-Mobile.apk"
+  "kod": 4,
+  "nazwa": "0.4.0",
+  "opis": "Motywy: jasny i wysoki kontrast (Ustawienia > Wygl\u0105d), uk\u0142ad na tabletach.",
+  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.4.0/JavaQuest-Mobile.apk"
 }
