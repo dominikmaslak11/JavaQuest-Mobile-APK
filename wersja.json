@@ -1,6 +1,6 @@
 {
-  "kod": 2,
-  "nazwa": "0.2.0",
-  "opis": "Diagnostyka, testy na przeskoczenie, ekran Post\u0119py, wizualizator kodu krok po kroku, laboratorium algorytm\u00f3w, lektor lekcji i powiadomienia.",
-  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.2.0/JavaQuest-Mobile.apk"
+  "kod": 3,
+  "nazwa": "0.3.0",
+  "opis": "Import post\u0119pu z komputera (postep.properties lub zip), kopie zapasowe, zapis kopii do Pobranych.",
+  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.3.0/JavaQuest-Mobile.apk"
 }
