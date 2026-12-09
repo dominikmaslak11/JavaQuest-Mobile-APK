@@ -1,6 +1,6 @@
 {
-  "kod": 8,
-  "nazwa": "0.7.0",
-  "opis": "Strumienie (Stream, IntStream, DoubleStream), Optional i Collectors: filter, map, sorted, collect, groupingBy, joining, toMap i inne. Wnioskowanie typ\u00f3w z lambd.",
-  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.7.0/JavaQuest-Mobile.apk"
+  "kod": 9,
+  "nazwa": "0.8.0",
+  "opis": "Klasy anonimowe i lokalne (z przechwytywaniem zmiennych), lambdy dla w\u0142asnych interfejs\u00f3w funkcyjnych, klasy u\u017cytkownika implementuj\u0105ce Comparator/Runnable/Function.",
+  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.8.0/JavaQuest-Mobile.apk"
 }
