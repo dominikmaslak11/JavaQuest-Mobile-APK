@@ -1,6 +1,6 @@
 {
-  "kod": 5,
-  "nazwa": "0.4.1",
-  "opis": "Poprawka: motyw jest stosowany od pierwszej klatki, bez b\u0142ysku ciemnego t\u0142a; domy\u015blnie zgodny z systemem.",
-  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.4.1/JavaQuest-Mobile.apk"
+  "kod": 6,
+  "nazwa": "0.5.0",
+  "opis": "Interpreter obs\u0142uguje kolekcje: ArrayList, LinkedList, Stack, Queue, Deque, PriorityQueue, HashMap/TreeMap/LinkedHashMap, HashSet/TreeSet, Iterator, Collections, Comparable. Nowe animacje w laboratorium.",
+  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.5.0/JavaQuest-Mobile.apk"
 }
