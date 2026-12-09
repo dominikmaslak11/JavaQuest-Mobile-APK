@@ -1,6 +1,6 @@
 {
-  "kod": 6,
-  "nazwa": "0.5.0",
-  "opis": "Interpreter obs\u0142uguje kolekcje: ArrayList, LinkedList, Stack, Queue, Deque, PriorityQueue, HashMap/TreeMap/LinkedHashMap, HashSet/TreeSet, Iterator, Collections, Comparable. Nowe animacje w laboratorium.",
-  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.5.0/JavaQuest-Mobile.apk"
+  "kod": 7,
+  "nazwa": "0.6.0",
+  "opis": "Lambdy i referencje do metod: sort z komparatorem, forEach, removeIf, merge, computeIfAbsent, Comparator.comparing, Function/Supplier/Predicate i inne interfejsy funkcyjne.",
+  "apk": "https://github.com/dominikmaslak11/JavaQuest-Mobile-APK/releases/download/v0.6.0/JavaQuest-Mobile.apk"
 }
